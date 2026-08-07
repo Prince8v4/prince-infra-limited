@@ -8,7 +8,7 @@
   body {
     background-color: #f4f4f4;
     color: #333;
-    background-image: url('/images/container1.jpg');
+    background-image: url('../images/container1.jpg');
     background-size: cover;
   }
   
